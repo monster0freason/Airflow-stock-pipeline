@@ -1,0 +1,31 @@
+//stock_api(video 27)
+
+connection_id :stock_api
+connection_type : HTTP
+Host: https://query1.finance.yahoo.com/
+
+{
+"endpoint":"/v8/finance/chart/",
+ "headers": {
+ 	"Content-Type":"application/json",
+   "User-Agent":"Mozilla/5.0",
+   "Accept":"application/json"
+ }
+
+}
+
+
+
+
+// minio(video 28)
+
+connection_id :minio
+connection_type : Amazon web services
+AWS access key id: minio
+aws secret access key: minio123
+Host: https://query1.finance.yahoo.com/
+
+{
+"endpoint":"http://mini:9000"
+
+}
